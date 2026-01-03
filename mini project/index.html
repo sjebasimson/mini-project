@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Home Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🏠 Smart Home Dashboard</h1>
+    <div class="time" id="time"></div>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>🌡 Temperature</h2>
+      <div class="value" id="temp">22°C</div>
+      <div class="device-status">Living Room</div>
+    </div>
+
+    <div class="card">
+      <h2>💡 Lights</h2>
+      <div class="status">
+        <span>Living Room</span>
+        <div class="toggle" onclick="toggleDevice(this, 'lights')"></div>
+      </div>
+      <div class="device-status" id="lights-status">Off</div>
+    </div>
+
+    <div class="card">
+      <h2>🔒 Security</h2>
+      <div class="status">
+        <span>Alarm</span>
+        <div class="toggle on" onclick="toggleDevice(this, 'alarm')"></div>
+      </div>
+      <div class="device-status" id="alarm-status">Armed</div>
+    </div>
+
+    <div class="card">
+      <h2>🌀 Fan</h2>
+      <div class="status">
+        <span>Bedroom</span>
+        <div class="toggle" onclick="toggleDevice(this, 'fan')"></div>
+      </div>
+      <div class="device-status" id="fan-status">Off</div>
+    </div>
+  </main>
+
+  <footer>Smart Home UI • HTML CSS JS</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
